@@ -1,0 +1,53 @@
+{
+  "job_title": "Software Engineer, Server",
+  "company_name": "Lyft",
+  "location": "Toronto, Canada",
+  "remote_status": "hybrid",
+  "required_skills": [
+    "Python",
+    "Go",
+    "Object-oriented programming",
+    "Data structures",
+    "Algorithms"
+  ],
+  "preferred_skills": [
+    "Side projects",
+    "Open-source projects"
+  ],
+  "experience_years_min": null,
+  "experience_years_max": null,
+  "seniority_level": "not_specified",
+  "education_requirements": "BS/MS or equivalent in Computer Engineering, Computer Science, or related field or equivalent practical experience",
+  "salary": {
+    "min_value": 88000,
+    "max_value": 110000,
+    "currency": "CAD",
+    "period": "annual",
+    "raw": "CAD $88,000 - CAD $110,000"
+  },
+  "key_responsibilities": [
+    "Write well-crafted, well-tested, readable, maintainable code",
+    "Participate in code reviews to ensure code quality and distribute knowledge",
+    "Participate in our team's on call rotation",
+    "Identify, triage, debug and resolve issues/bugs across our various applications and platforms",
+    "Explain the various trade offs made in decisions",
+    "Manage project priorities, deadlines, and deliverables"
+  ],
+  "benefits": [
+    "Extended health and dental coverage options",
+    "Life insurance",
+    "Disability benefits",
+    "Mental health benefits",
+    "Family building benefits",
+    "Child care and pet benefits",
+    "Lyft funded Health Care Savings Account",
+    "RRSP plan with company match",
+    "Flexible paid time off policy",
+    "18 weeks of paid parental leave top-up",
+    "Subsidized commuter benefits",
+    "Lyft ride credits",
+    "4 weeks per year work-from-anywhere flexibility"
+  ],
+  "posting_url": "https://app.careerpuck.com/job-board/lyft/job/8391483002?gh_jid=8391483002",
+  "company_research": "Lyft is a major player in the transportation-as-a-service (TaaS) industry, operating a multimodal platform that includes ridesharing, bike and scooter sharing, and car rentals. Headquartered in San Francisco, the company employs approximately **3,900 people** globally. For a Software Engineer on the Rider Team in Toronto, you will be joining a key engineering hub focused on the core consumer experience.\n\n### **Business & Recent Developments**\nLyft has recently shifted toward aggressive growth and operational efficiency. In late 2024 and early 2025, the company reported significant financial improvements, including a surge in net income and revenue. Key recent developments include:\n*   **Strategic Partnerships:** A major 2025 partnership with **Curb** integrates Lyft’s platform with taxi networks to increase ride density.\n*   **Product Innovation:** The company is heavily investing in \"smarter rides\" through AI-driven dispatch and pricing, as well as new driver-relief programs to stabilize the supply side of the marketplace.\n*   **Market Position:** While primarily focused on North America, Lyft is positioning itself as the \"customer-first\" alternative to Uber, emphasizing a more focused, localized service model.\n\n### **Culture & Engineering Environment**\nLyft’s engineering culture is known for being **product-centric and collaborative**. \n*   **Toronto Hub:** The Toronto office is highly rated on Glassdoor (3.8/5), with specific praise for **Diversity & Inclusion (4.3/5)** and **Work-Life Balance (4.0/5)**. \n*   **Tech Stack & Values:** As a Server Engineer, you’ll likely work with Go, Python, or Java within a microservices architecture. The engineering blog highlights a culture of \"ownership,\" where engineers are expected to contribute to the full product lifecycle, not just write code.\n*   **Sentiment:** Employees frequently cite a \"mission-driven\" atmosphere and high-caliber peer groups as pros, though some note the fast-paced nature of the industry can lead to shifting priorities.\n\nFor your application, emphasize your ability to build scalable backend systems that directly impact user retention and \"real-world\" logistics, as the Rider Team is central to Lyft's 2025 growth strategy."
+}

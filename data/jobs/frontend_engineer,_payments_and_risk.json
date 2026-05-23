@@ -1,0 +1,50 @@
+{
+  "job_title": "Frontend Engineer, Payments and Risk",
+  "company_name": "Stripe",
+  "location": "Toronto or Remote in Canada",
+  "remote_status": "hybrid",
+  "required_skills": [
+    "HTML",
+    "CSS",
+    "TypeScript",
+    "React",
+    "Software development",
+    "Building user interfaces",
+    "API development"
+  ],
+  "preferred_skills": [
+    "Experience working in high-growth teams",
+    "Experience building financial systems",
+    "Experience building tools for financial experts"
+  ],
+  "experience_years_min": 2,
+  "experience_years_max": null,
+  "seniority_level": "not_specified",
+  "education_requirements": null,
+  "salary": {
+    "min_value": 135200,
+    "max_value": 202800,
+    "currency": "CAD",
+    "period": "annual",
+    "raw": "CA$135,200 - CA$202,800"
+  },
+  "key_responsibilities": [
+    "Work with a wide range of systems, processes, and technologies to own and solve problems from end-to-end",
+    "Build elegant APIs and user experiences that enable merchants to run and scale their businesses",
+    "Craft new products and features such as building the fastest and most seamless checkout flow",
+    "Explore creative opportunities for next-gen payments experiences",
+    "Collaborate with stakeholders across the organization such as product, design, infrastructure, marketing and operations",
+    "Develop and execute against both short- and long-term roadmaps",
+    "Uphold high engineering standards and bring consistency to codebases and processes"
+  ],
+  "benefits": [
+    "Equity",
+    "Company bonus",
+    "Retirement plans",
+    "Health benefits",
+    "Wellness stipends",
+    "Flexible work options"
+  ],
+  "posting_url": "https://stripe.com/jobs/listing/frontend-engineer-payments-and-risk/6786210?gh_src=73vnei",
+  "company_research": "Stripe is a global financial infrastructure platform that builds the economic backbone of the internet. Primarily operating in the fintech industry, Stripe provides tools for payment processing, risk management (Radar), and business operations (Billing, Tax, and Issuing). As of 2025, Stripe is one of the world’s most valuable private companies, processing over $1.9 trillion in total payment volume—roughly 1.6% of global GDP.\n\n**Recent Developments:**\nStripe is currently experiencing massive growth, with payment volume increasing by 34% year-over-year. Recent focus areas include the expansion of the \"Global Payments and Treasury Network\" and heavy investment in AI/ML to combat sophisticated fraud. The company recently announced a significant tender offer for employees, signaling strong financial health and a potential path toward a public listing, though they remain private.\n\n**Engineering Culture:**\nStripe is renowned for its high \"talent density\" and a culture that prioritizes technical excellence and clear communication. Key cultural signals include:\n*   **Writing-Heavy Culture:** Decisions are often made through long-form \"frictionless\" documents rather than just meetings.\n*   **Operational Excellence:** For a Frontend role in Payments and Risk, there is a heavy emphasis on reliability and \"API-first\" design. You will likely work with a modern stack (React, TypeScript) but must focus on the high stakes of financial data.\n*   **The \"Stripe Way\":** The culture values \"thinking from first principles\" and \"moving with urgency.\" Engineering blogs highlight a focus on building internal tooling to automate away manual tasks.\n*   **Feedback:** Glassdoor reviews frequently cite a high-performance bar and smart colleagues, though some note the work-life balance can be intense due to the company's rapid pace.\n\nFor a Frontend Engineer in Payments and Risk, you will be at the intersection of user experience and security, building interfaces that make complex financial flows feel simple while preventing billions in fraudulent transactions."
+}

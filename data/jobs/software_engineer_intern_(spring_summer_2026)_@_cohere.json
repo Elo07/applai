@@ -1,0 +1,53 @@
+{
+  "job_title": "Software Engineer Intern (Spring/Summer 2026)",
+  "company_name": "Cohere",
+  "location": "Canada; Europe; London; United States",
+  "remote_status": "remote",
+  "required_skills": [
+    "Software Engineering",
+    "Machine Learning",
+    "NLP",
+    "API development",
+    "Data pipelines",
+    "Infrastructure",
+    "CI/CD",
+    "Technical documentation"
+  ],
+  "preferred_skills": [
+    "Frontend",
+    "Backend",
+    "Full-stack",
+    "Infrastructure",
+    "Crawlers",
+    "Storage",
+    "Filters"
+  ],
+  "experience_years_min": null,
+  "experience_years_max": null,
+  "seniority_level": "intern",
+  "education_requirements": "Currently enrolled in a post-secondary program",
+  "salary": null,
+  "key_responsibilities": [
+    "Ship delightful experiences for our user-facing products, meticulously crafting code for browsers or server code.",
+    "Build features for the API platform that directly impact users.",
+    "Design and implement robust data pipelines (crawlers, storage, filters).",
+    "Design and implement scalable services or infrastructure for machine learning development.",
+    "Build internal tooling (CI/CD, dev utilities) to move faster together.",
+    "Build tech writing skills through maintaining and contributing to technical documentation, both internal and external facing.",
+    "Keep up with the cutting edge and adopt new technologies to improve performance and reliability across Cohere."
+  ],
+  "benefits": [
+    "Open and inclusive culture",
+    "Weekly lunch stipend",
+    "In-office lunches & snacks",
+    "Full health and dental benefits",
+    "Mental health budget",
+    "100% Parental Leave top-up for up to 6 months",
+    "Personal enrichment benefits (arts, culture, fitness, well-being)",
+    "Remote-flexible",
+    "Co-working stipend",
+    "6 weeks of vacation (30 working days)"
+  ],
+  "posting_url": "https://jobs.ashbyhq.com/cohere/66c98ca3-334b-4a6a-a27c-5807b3686121",
+  "company_research": "**Cohere** is a leading enterprise-focused AI company in the **Large Language Model (LLM)** space. Founded in 2019 by former Google Brain researchers (including Aidan Gomez, a co-author of the seminal \"Attention is All You Need\" paper), the company is headquartered in Toronto and San Francisco, with a global remote workforce of approximately **400–500 employees**.\n\n### **What They Do**\nUnlike consumer-facing competitors like OpenAI, Cohere focuses strictly on **enterprise AI**. They provide high-performance NLP models for tasks like semantic search, Retrieval-Augmented Generation (RAG), and text summarization. Their competitive edge lies in being **cloud-agnostic**, allowing businesses to deploy models on AWS, Google Cloud, or Oracle to maintain data privacy. Key products include the **Command** family of models and **Embed/Rerank** for search optimization.\n\n### **Recent Developments**\n*   **Funding & Valuation:** In mid-2024, Cohere raised $500M in Series D funding, valuing the company at **$5.5 billion**.\n*   **Revenue Growth:** The company has seen explosive growth, reportedly reaching an annualized revenue run rate of over **$240M** by early 2025.\n*   **Model Innovation:** They recently launched **Command R+**, a model specifically optimized for complex RAG workflows and multi-step tool use (agents).\n\n### **Culture & Engineering Signals**\n*   **Engineering Excellence:** The culture is deeply rooted in research and high-scale systems. Engineering blogs highlight a focus on efficiency, distributed training, and \"production-ready\" AI.\n*   **Intern Experience:** Glassdoor reviews from interns are generally high (4.5+ stars), praising the **high level of autonomy** and the opportunity to work on \"frontier\" problems. However, some note the fast-paced \"startup chaos\" where priorities can shift rapidly.\n*   **Values:** The company emphasizes a \"mission-driven\" approach to scaling intelligence and maintains a strong presence in the open-source and research communities (e.g., through Cohere For AI).\n\nFor a Software Engineer Intern, this is an elite environment where you will likely work on the infrastructure supporting massive model deployments or the APIs that serve thousands of enterprise developers."
+}

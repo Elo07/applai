@@ -1,0 +1,42 @@
+{
+  "job_title": "Software Developer, New Grad",
+  "company_name": "IXL Learning",
+  "location": "Toronto, Canada",
+  "remote_status": "onsite",
+  "required_skills": [
+    "Java",
+    "Object-oriented programming"
+  ],
+  "preferred_skills": [
+    "SQL",
+    "JavaScript",
+    "CSS",
+    "React",
+    "Linux",
+    "Git"
+  ],
+  "experience_years_min": null,
+  "experience_years_max": null,
+  "seniority_level": "not_specified",
+  "education_requirements": "Bachelor's or advanced degree in computer science or a related discipline",
+  "salary": {
+    "min_value": 90000,
+    "max_value": 92000,
+    "currency": "CAD",
+    "period": "annual",
+    "raw": "$90,000 to $92,000 CAD"
+  },
+  "key_responsibilities": [
+    "Design, implement, test, deploy, and refine a large set of integrations and internal tools",
+    "Find and use the best technologies to add features to our products",
+    "Implement data exchange methods and standards and develop prototypes",
+    "Work in a fast-paced, agile environment to ensure timely delivery of high-quality solutions",
+    "Help to mature existing and develop new standardized processes around IXL’s technical implementations",
+    "Contribute to the vision and design of a next-generation integration platform"
+  ],
+  "benefits": [
+    "Health benefits"
+  ],
+  "posting_url": "https://www.ixl.com/company/careers?gh_jid=8430283002&gh_src=9ab9c2a12",
+  "company_research": "**IXL Learning** is a leading educational technology (EdTech) company headquartered in San Mateo, California, with a growing presence in Toronto. Founded in 1998, the company has expanded into a global powerhouse with over 1,000 employees (and a broader network of 5,000 across its family of brands, including Rosetta Stone, Wyzant, and Education.com). Its flagship product, IXL, is a personalized learning platform used by over 15 million students and 1 million teachers worldwide, covering K-12 curriculum in math, English, science, and social studies.\n\n**Recent Developments & Tech Focus**\nIXL has been in an aggressive acquisition phase, recently adding platforms like TPT (Teachers Pay Teachers) and Emmersion to its portfolio. For a New Grad Software Developer, this means working in a high-growth environment focused on scalability. The Toronto office specifically focuses on building integrations for large-scale school districts, which involves handling massive datasets and ensuring seamless interoperability between IXL’s ecosystem and third-party educational tools.\n\n**Culture & Engineering Environment**\nEmployee reviews from Glassdoor and Indeed highlight a culture that balances a mission-driven \"education first\" mindset with technical rigor. \n*   **Work-Life Balance:** Frequently cited as a major pro, with manageable hours and a collaborative, low-ego environment.\n*   **Autonomy:** New grads often report having a significant say in design decisions and project direction early on.\n*   **Tech Stack:** While they use a variety of tools, the core environment typically involves Java, SQL, and JavaScript, with a focus on building robust, high-concurrency web applications.\n\nFor an applicant, IXL offers the stability of an established, profitable company with the impact of a product that directly affects student learning outcomes. The Toronto team is described as friendly and tight-knit, offering a strong mentorship environment for those starting their careers."
+}

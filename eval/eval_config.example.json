@@ -1,0 +1,28 @@
+{
+  "_comment": "Copy this file to eval_config.json and fill in your ground-truth values.",
+  "extraction": [
+    {
+      "posting_json": "data/jobs/your-posting.json",
+      "expected_title": "Software Engineer",
+      "expected_company": "Acme Corp",
+      "expected_required_skills": ["Python", "JavaScript"],
+      "expected_seniority": "not_specified",
+      "notes": "Optional notes about this test case"
+    }
+  ],
+  "scoring": [
+    {
+      "posting_pdf": "data/raw/jobs/Your Posting.pdf",
+      "expected_fit_level": "strong",
+      "expected_score_range": [70, 100],
+      "notes": "A role you are well qualified for"
+    },
+    {
+      "posting_pdf": "data/raw/jobs/Stretch Role.pdf",
+      "expected_fit_level": "weak",
+      "expected_score_range": [10, 40],
+      "notes": "A role with significant skill gaps"
+    }
+  ],
+  "consistency_posting": "data/raw/jobs/Your Posting.pdf"
+}

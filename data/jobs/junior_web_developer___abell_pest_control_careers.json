@@ -1,0 +1,46 @@
+{
+  "job_title": "Junior Web Developer",
+  "company_name": "Abell Pest Control",
+  "location": "Etobicoke, ON M9W5B4, CAN",
+  "remote_status": "onsite",
+  "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "C#",
+    "ASP.Net Web Forms",
+    "MVC frameworks",
+    "TSQL",
+    "Microsoft SQL Server",
+    "RESTful APIs",
+    "JSON",
+    "Azure DevOps"
+  ],
+  "preferred_skills": [
+    "DevExpress component suite",
+    "Field service domain experience"
+  ],
+  "experience_years_min": 3,
+  "experience_years_max": null,
+  "seniority_level": "junior",
+  "education_requirements": null,
+  "salary": {
+    "min_value": null,
+    "max_value": null,
+    "currency": null,
+    "period": null,
+    "raw": "TBA"
+  },
+  "key_responsibilities": [
+    "Participate in the design, implementation, and ongoing maintenance of various ASP.Net websites",
+    "Integration of web site elements with a large, well-established back-end data store",
+    "Directing or performing Website updates",
+    "Developing or validating test routines and schedules to ensure that test cases mimic external interfaces",
+    "Identifying problems uncovered by client feedback and testing and correcting or referring problems",
+    "Evaluating code to ensure it meets industry standards and is compatible with browsers, devices, or operating systems",
+    "Determining user needs by analyzing technical requirements"
+  ],
+  "benefits": [],
+  "posting_url": "https://recruiting.ultipro.ca/ABE5000ABLP/JobBoard/b6a28b65-512b-400f-b5c4-4c82084a4831/OpportunityDetail?opportunityId=a3a51ba4-af67-4aef-9d5f-c0efbe9",
+  "company_research": "Abell Pest Control is a prominent North American provider of pest management services, operating as a family-owned business since 1924. Headquartered in Etobicoke, Ontario, the company employs between 500 and 1,000 people across more than 40 locations in Canada and the United States. They serve residential, commercial, and industrial clients, focusing on integrated pest management (IPM) and technology-driven solutions.\n\n**What They Do & Recent Developments**\nWhile their core business is pest control, Abell has increasingly invested in digital transformation. For a Junior Web Developer, this means working on internal proprietary software, customer-facing portals, and mobile applications used by field technicians. Recent developments include the expansion of their \"Electronic Site Management\" systems, which provide real-time reporting and data analytics to large-scale commercial clients.\n\n**Company Culture & Engineering Environment**\nEmployee feedback on Glassdoor and Indeed highlights a \"family-oriented\" atmosphere that balances the stability of a large corporation with the feel of a smaller company. \n*   **Culture Signals:** Reviews frequently mention a supportive management style and a focus on long-term employee retention. The company is often praised for its training programs and competitive compensation.\n*   **Work Environment:** As the role is based at the Corporate Home Office, you will likely be part of a centralized IT team supporting a decentralized workforce. \n*   **Pros/Cons:** Common \"pros\" include job security and a friendly team environment. \"Cons\" occasionally mention the traditional nature of the industry, which may mean working with some legacy systems alongside newer web initiatives.\n\nFor an applicant, Abell represents a stable, established employer looking to modernize its service delivery through technology, offering a solid environment for a junior developer to gain experience in full-cycle application support."
+}

@@ -1,0 +1,49 @@
+{
+  "job_title": "Software Engineering Intern (Summer, Masters))",
+  "company_name": "Proofpoint",
+  "location": "Toronto, Canada",
+  "remote_status": "onsite",
+  "required_skills": [
+    "TypeScript",
+    "JavaScript",
+    "Java",
+    "Python",
+    "API integration",
+    "State management",
+    "Testing",
+    "REST",
+    "gRPC",
+    "Data modeling",
+    "Search concepts (relevance, ranking, filters/facets)"
+  ],
+  "preferred_skills": [
+    "Embeddings/RAG",
+    "Vector databases (FAISS, Milvus, Pinecone)",
+    "OpenSearch",
+    "Elasticsearch",
+    "UI/UX sensibility for search",
+    "Observability tools (logs/metrics/tracing)",
+    "Cloud deployment basics"
+  ],
+  "experience_years_min": null,
+  "experience_years_max": null,
+  "seniority_level": "intern",
+  "education_requirements": "Masters",
+  "salary": null,
+  "key_responsibilities": [
+    "Implement semantic + hybrid search experiences (filters, facets, ranking, highlighting)",
+    "Integrate the application with search services (vector DB / OpenSearch/Elasticsearch, rerankers, query services) via clean APIs",
+    "Build workflows around results: saved searches, collections, export, auditability, and performance tuning",
+    "Add instrumentation for search quality and latency (telemetry, dashboards, error handling)",
+    "Deliver a working semantic search feature slice (UI + API integration) with quality/latency metrics and tests"
+  ],
+  "benefits": [
+    "Competitive compensation",
+    "Comprehensive benefits",
+    "Flexible work environment",
+    "Annual wellness and community outreach days",
+    "Global collaboration and networking opportunities"
+  ],
+  "posting_url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Toronto-Canada/Software-Engineering-Intern--Summer--10-weeks-_R13717?source=LinkedIn",
+  "company_research": "Proofpoint is a global leader in the **cybersecurity** industry, specifically focusing on \"human-centric\" security. Headquartered in Sunnyvale, California, the company employs over **4,000 people** and serves more than 8,000 enterprise customers, including over half of the Fortune 1000.\n\n### What They Do\nProofpoint provides cloud-based software-as-a-service (SaaS) solutions that protect organizations from advanced threats delivered via email, social media, and mobile apps. Their core product suite includes email security, data loss prevention (DLP), and security awareness training. For a Software Engineering Intern, this means working on high-scale distributed systems that process massive amounts of data to detect and block malicious activity in real-time.\n\n### Recent Developments\n*   **Private Ownership:** In 2021, Proofpoint was acquired by Thoma Bravo for approximately $12.3 billion, transitioning from a public company to a private one.\n*   **Strategic Acquisitions:** The company continues to expand its portfolio, recently acquiring companies like **Tessian** (AI-based email security) and **Illusive** (identity threat detection) to bolster its AI and identity protection capabilities.\n*   **Operational Shifts:** Like many tech giants, Proofpoint underwent a restructuring in early 2024, which included a reduction of about 6% of its global workforce to align with long-term growth goals in key international hubs like Toronto.\n\n### Culture Signals\n*   **Engineering Environment:** Reviews on Glassdoor and Indeed highlight a collaborative and technically challenging environment. Engineers often mention a \"mission-driven\" culture focused on the real-world impact of stopping cyberattacks.\n*   **Toronto Presence:** The Toronto office is a significant engineering hub. Employees generally report a positive work-life balance, though some recent reviews note a shift toward more structured \"return-to-office\" expectations for those near local hubs.\n*   **Growth Mindset:** As an intern, you can expect a focus on mentorship; the company is known for integrating interns into \"real\" production teams rather than siloed projects."
+}

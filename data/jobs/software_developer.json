@@ -1,0 +1,54 @@
+{
+  "job_title": "Software Developer",
+  "company_name": "Priceline",
+  "location": "Toronto",
+  "remote_status": "hybrid",
+  "required_skills": [
+    "Java",
+    "Core Java",
+    "SQL",
+    "Spring Frameworks",
+    "Web Services",
+    "APIs",
+    "Javascript",
+    "Node.js",
+    "Git",
+    "Gitflow"
+  ],
+  "preferred_skills": [
+    "Microservices",
+    "Kubernetes",
+    "Dockers",
+    "Cloud",
+    "GCP",
+    "AWS"
+  ],
+  "experience_years_min": 5,
+  "experience_years_max": null,
+  "seniority_level": "not_specified",
+  "education_requirements": "Bachelor’s degree or higher in Computer Science or equivalent work experience.",
+  "salary": {
+    "min_value": 100000,
+    "max_value": 120000,
+    "currency": "CAD",
+    "period": "annual",
+    "raw": "$100,000-120,000 CAD"
+  },
+  "key_responsibilities": [
+    "Participate in critical projects with direct impact on the evolution of Priceline's business.",
+    "Be part of a cross-functional agile team that continuously experiments, iterates and delivers on new product objectives.",
+    "Design and develop back end systems and REST APIs.",
+    "Build low latency and high throughput transactional services with continuous integration and automation testing.",
+    "Implement SQL composition skills that collects and queries data for investigation and analysis in real time.",
+    "Utilize knowledge to understand codebase, systems and business requirements to effectively make changes to applications.",
+    "Effectively collaborate and engage in team efforts, speak up for best solutions and compromise when necessary."
+  ],
+  "benefits": [
+    "Hybrid work model (Two days in-office)",
+    "Annual bonus eligibility",
+    "Equity grant eligibility",
+    "Inclusive environment"
+  ],
+  "posting_url": "https://priceline.wd1.myworkdayjobs.com/Priceline/job/Toronto/Software-Developer_R5478?source=Linkedin",
+  "company_research": "### **Company Overview: Priceline**\n\n**Industry & Size**\nPriceline is a major player in the **Online Travel Agency (OTA)** industry and a primary subsidiary of **Booking Holdings** (NASDAQ: BKNG). While Booking Holdings employs over 24,000 people globally, Priceline operates as a distinct brand with a mid-to-large corporate scale (estimated 1,000–5,000 employees). Its Toronto office serves as a key tech hub for its North American operations.\n\n**What They Do**\nPriceline provides a platform for discount travel reservations, including hotels, flights, cars, and vacation packages. They are famous for their \"Name Your Own Price\" legacy but have pivoted toward a data-driven, transparent pricing model. For a Java Developer, the work involves high-volume transaction processing and real-time inventory management.\n\n**Recent Developments & Tech Stack**\n*   **Generative AI Focus:** Priceline recently launched **\"Penny,\"** a generative AI travel assistant built on Google Cloud’s Vertex AI. This is a major strategic shift, moving from simple search filters to conversational commerce.\n*   **Modern Infrastructure:** The engineering team has migrated heavily to **Google Cloud Platform (GCP)**. They utilize **Java/Spring Boot** for microservices, managed via **Google Kubernetes Engine (GKE)**. They also use Apache Pulsar for real-time data streaming and Astra DB for vector search capabilities.\n\n**Culture & Engineering Signals**\n*   **Work Model:** The Toronto office follows a **hybrid model** (two days in-office), emphasizing a balance between collaboration and flexibility.\n*   **Engineering Culture:** Reviews on Glassdoor and LinkedIn highlight a \"fast-paced, startup-like\" feel within a large corporate structure. Engineers are expected to be \"product-minded,\" meaning you won't just write code; you'll help define the product roadmap alongside business leaders.\n*   **Values:** The company emphasizes \"experimentation\" and \"iteration.\" For a developer, this suggests a culture that supports A/B testing and data-backed decision-making rather than rigid, top-down requirements."
+}

@@ -1,0 +1,59 @@
+{
+  "extraction": [
+    {
+      "posting_json": "data/jobs/frontend_engineer,_payments_and_risk.json",
+      "expected_title": "Frontend Engineer",
+      "expected_company": "Stripe",
+      "expected_required_skills": ["HTML", "CSS", "TypeScript", "React"],
+      "expected_seniority": "not_specified",
+      "notes": "Stripe frontend role — salary disclosed, hybrid Toronto"
+    },
+    {
+      "posting_json": "data/jobs/junior_web_developer___abell_pest_control_careers.json",
+      "expected_title": "Junior Web Developer",
+      "expected_company": "Abell Pest Control",
+      "expected_required_skills": ["HTML", "CSS", "JavaScript"],
+      "expected_seniority": "junior",
+      "notes": "Only posting with explicit junior seniority level"
+    },
+    {
+      "posting_json": "data/jobs/robotics_-_software_development_engineer_intern_-_2026_-_toronto_-_job_id__3136815___amazon.jobs.json",
+      "expected_title": "Software Development Engineer Intern",
+      "expected_company": "Amazon",
+      "expected_required_skills": ["Java", "Python"],
+      "expected_seniority": "intern",
+      "notes": "Amazon robotics intern — title drives classification, not boilerplate body text"
+    },
+    {
+      "posting_json": "data/jobs/software_engineer_intern_(spring_summer_2026)_@_cohere.json",
+      "expected_title": "Software Engineer Intern",
+      "expected_company": "Cohere",
+      "expected_required_skills": ["Machine Learning", "NLP", "Data pipelines", "Infrastructure", "CI/CD"],
+      "expected_seniority": "intern",
+      "notes": "Cohere intern — skills derived from responsibilities section of posting"
+    },
+    {
+      "posting_json": "data/jobs/lyft_software_engineer,_server.json",
+      "expected_title": "Software Engineer",
+      "expected_company": "Lyft",
+      "expected_required_skills": ["Python"],
+      "expected_seniority": "not_specified",
+      "notes": "Lyft backend server role"
+    }
+  ],
+  "scoring": [
+    {
+      "posting_pdf": "data/raw/jobs/Job Application for Intern - Frontend Developer at Kensington.pdf",
+      "expected_fit_level": "moderate",
+      "expected_score_range": [40, 75],
+      "notes": "Frontend intern role — React/Next.js/GraphQL required; moderate fit for junior frontend candidate"
+    },
+    {
+      "posting_pdf": "data/raw/jobs/Lyft Software Engineer, Server.pdf",
+      "expected_fit_level": "moderate",
+      "expected_score_range": [40, 70],
+      "notes": "Backend/server role — Python matched, Go is main gap, OOP/DS&A not explicit in resume; ATS-calibrated range"
+    }
+  ],
+  "consistency_posting": "data/raw/jobs/IXL Learning Job Posting.pdf"
+}

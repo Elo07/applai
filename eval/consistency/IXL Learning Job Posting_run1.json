@@ -1,0 +1,42 @@
+{
+  "job_title": "Software Developer, New Grad",
+  "company_name": "IXL Learning",
+  "location": "Toronto, Canada",
+  "remote_status": "onsite",
+  "required_skills": [
+    "Java",
+    "Object-oriented programming"
+  ],
+  "preferred_skills": [
+    "SQL",
+    "JavaScript",
+    "CSS",
+    "React",
+    "Linux",
+    "Git"
+  ],
+  "experience_years_min": null,
+  "experience_years_max": null,
+  "seniority_level": "not_specified",
+  "education_requirements": "Bachelor's or advanced degree in computer science or a related discipline",
+  "salary": {
+    "min_value": 90000,
+    "max_value": 92000,
+    "currency": "CAD",
+    "period": "annual",
+    "raw": "$90,000 to $92,000 CAD"
+  },
+  "key_responsibilities": [
+    "Design, implement, test, deploy, and refine a large set of integrations and internal tools",
+    "Find and use the best technologies to add features to our products",
+    "Implement data exchange methods and standards and develop prototypes",
+    "Work in a fast-paced, agile environment to ensure timely delivery of high-quality solutions",
+    "Mature existing and develop new standardized processes around IXL’s technical implementations",
+    "Contribute to the vision and design of a next-generation integration platform"
+  ],
+  "benefits": [
+    "Health benefits"
+  ],
+  "posting_url": "https://www.ixl.com/company/careers?gh_jid=8430283002&gh_src=9ab9c2a12",
+  "company_research": "**IXL Learning** is a prominent mid-sized educational technology (EdTech) company headquartered in San Mateo, California, with a growing presence in Toronto. Founded in 1998, the company has evolved from a small software developer into a global leader in personalized learning, now employing approximately **1,100 people** and generating an estimated **$550M+ in annual revenue**.\n\n### **What They Do**\nIXL provides a comprehensive K-12 curriculum and diagnostic platform used by over 15 million students worldwide. Their product suite covers math, English language arts, science, social studies, and Spanish. The company has expanded aggressively through acquisitions, recently adding brands like **Rosetta Stone, Wyzant, Emmersion, and Evan-Moor** to its portfolio.\n\n### **Recent Developments**\nThe company is currently focused on deep integration across its acquired platforms and expanding its enterprise tools for large school districts. For a New Grad Software Developer, this means working on high-scale systems that handle massive amounts of real-time student data and \"first-of-their-kind\" educational tools.\n\n### **Culture & Engineering Signals**\n*   **Work Environment:** Reviews on Glassdoor and Indeed (averaging 3.5–4 stars) describe a mission-driven culture where employees feel their work has a tangible impact on education. \n*   **Engineering Focus:** The culture is often described as academic and collaborative rather than \"move fast and break things.\" Developers typically work in small, agile teams with a high degree of ownership.\n*   **Tech Stack:** While the company keeps a low profile regarding its specific stack, interview reports suggest a heavy reliance on **Java, JavaScript (React), and SQL**, with a focus on building scalable, reliable web applications.\n*   **Pros/Cons:** Employees praise the work-life balance and stable growth but occasionally note that the company can feel more traditional/conservative in its engineering processes compared to high-growth Silicon Valley startups.\n\n**Key takeaway for your application:** Emphasize your interest in the intersection of technology and pedagogy. IXL values developers who are not just technically proficient but also care about the end-user experience for students and teachers."
+}

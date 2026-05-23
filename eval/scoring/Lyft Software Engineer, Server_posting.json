@@ -1,0 +1,53 @@
+{
+  "job_title": "Software Engineer, Server",
+  "company_name": "Lyft",
+  "location": "Toronto, Canada",
+  "remote_status": "hybrid",
+  "required_skills": [
+    "Python",
+    "Go",
+    "Object-oriented programming",
+    "Data structures",
+    "Algorithms"
+  ],
+  "preferred_skills": [
+    "Side projects",
+    "Open-source projects"
+  ],
+  "experience_years_min": null,
+  "experience_years_max": null,
+  "seniority_level": "not_specified",
+  "education_requirements": "BS/MS or equivalent in Computer Engineering, Computer Science, or related field or equivalent practical experience",
+  "salary": {
+    "min_value": 88000,
+    "max_value": 110000,
+    "currency": "CAD",
+    "period": "annual",
+    "raw": "CAD $88,000 - CAD $110,000"
+  },
+  "key_responsibilities": [
+    "Write well-crafted, well-tested, readable, maintainable code",
+    "Participate in code reviews to ensure code quality and distribute knowledge",
+    "Participate in our team's on call rotation",
+    "Identify, triage, debug and resolve issues/bugs across various applications and platforms",
+    "Explain various trade offs made in decisions",
+    "Manage project priorities, deadlines, and deliverables"
+  ],
+  "benefits": [
+    "Extended health and dental coverage",
+    "Life insurance",
+    "Disability benefits",
+    "Mental health benefits",
+    "Family building benefits",
+    "Child care and pet benefits",
+    "Health Care Savings Account",
+    "RRSP plan with company match",
+    "Flexible paid time off",
+    "18 weeks of paid parental leave top-up",
+    "Subsidized commuter benefits",
+    "Lyft ride credits",
+    "Work from anywhere for up to 4 weeks per year"
+  ],
+  "posting_url": "https://app.careerpuck.com/job-board/lyft/job/8391483002?gh_jid=8391483002",
+  "company_research": "**Company Overview**\nLyft is a major player in the North American mobility-as-a-service industry, primarily operating in the United States and Canada. As of 2024, the company employs approximately 3,000 people. While best known for its ridesharing platform, Lyft has expanded into a multimodal ecosystem including bike and scooter sharing, car rentals, and transit integration. The company recently achieved a significant financial milestone, reporting its first-ever GAAP profitable quarter in mid-2024, signaling a shift from aggressive growth to sustainable operational efficiency.\n\n**Recent Developments**\nLyft is currently focused on \"customer-obsessed\" innovation under CEO David Risher. Key 2024-2025 initiatives include the launch of \"Price Lock\" to stabilize commuting costs and a major push into autonomous vehicle (AV) partnerships with companies like May Mobility and Mobileye. For a Server Engineer, this means the backend must now support complex integrations with third-party AV fleets and real-time pricing algorithms.\n\n**Engineering Culture & Tech Stack**\nLyft is a pioneer in the cloud-native space, famously creating **Envoy**, the service proxy now central to the CNCF ecosystem. The server-side environment is heavily microservice-oriented, primarily utilizing **Go** and **Python**, with **Protocol Buffers** for service communication. \n\nThe Toronto office is a key engineering hub, often focusing on core product areas like the Rider Team. Glassdoor reviews from 2024 highlight a \"high-talent bar\" and a collaborative, mission-driven culture. Engineers praise the \"Lyft-speed\" of deployment but note that the environment is fast-paced with high expectations for ownership. The company emphasizes a \"Product-Minded Engineer\" philosophy, where backend developers are expected to understand the end-user impact of their code, not just the technical metrics."
+}

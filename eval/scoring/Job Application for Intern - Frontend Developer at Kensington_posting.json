@@ -1,0 +1,52 @@
+{
+  "job_title": "Intern - Frontend Developer",
+  "company_name": "Kensington",
+  "location": "Toronto",
+  "remote_status": "hybrid",
+  "required_skills": [
+    "CSS",
+    "Responsive design",
+    "Mobile-first layouts",
+    "Git",
+    "GitHub",
+    "CI/CD",
+    "Azure",
+    "SEO",
+    "Accessibility",
+    "Core Web Vitals",
+    "Application security"
+  ],
+  "preferred_skills": [
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Contentful",
+    "Headless CMS",
+    "GraphQL",
+    "Angular",
+    ".NET Core",
+    "C#",
+    "Cloudinary",
+    "Azure DevOps"
+  ],
+  "experience_years_min": 1,
+  "experience_years_max": 2,
+  "seniority_level": "intern",
+  "education_requirements": "Currently enrolled in a school/program",
+  "salary": null,
+  "key_responsibilities": [
+    "Contribute to modern frontend application using Next.js and React",
+    "Support UX and design systems while collaborating with design teams",
+    "Adopt a programmer’s mindset to content design and CMS configuration",
+    "Participate in planning, estimating, building, and testing high-impact features",
+    "Assist in architecting content and components and managing data",
+    "Provide internal customers with training, documentation, and technical support",
+    "Maintain and support ongoing operational needs"
+  ],
+  "benefits": [
+    "Hybrid work model",
+    "Flexible hours (Full-Time or Part-Time options)"
+  ],
+  "posting_url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5091736007?gh_src=d202zzuz7us",
+  "company_research": "**Kensington Tours** is a luxury travel company headquartered in Toronto, specializing in customized, private-guided tours across more than 120 countries. Operating within the high-end travel and hospitality industry, the company is a key brand under the **Navigatr Group**, a major travel holding company.\n\n### **Company Overview**\n*   **Size & Industry:** Kensington employs between 500 and 1,000 people. It operates in the luxury travel sector, focusing on \"tailor-made\" itineraries that include private guides, luxury transport, and curated accommodations.\n*   **What They Do:** They leverage a mix of deep destination expertise and proprietary technology to build complex, multi-city itineraries. For a Frontend Intern, this likely involves working on their booking engines, client-facing travel portals, or internal tools used by travel experts to customize trips.\n\n### **Recent Developments**\n*   **Growth Trends:** The company is currently seeing significant growth, reporting a 34% increase in summer travel to Africa and an 8% rise in European bookings for 2025.\n*   **Expansion:** They have recently expanded their portfolio to include specialized sub-brands like Kensington Yachts, Villas, and Private Jets, signaling a move toward becoming a comprehensive ultra-luxury service provider.\n\n### **Culture & Engineering Signals**\n*   **Environment:** Reviews on platforms like Glassdoor and Indeed (often found under \"Kensington Tours\" or \"Navigatr\") describe a fast-paced, professional, and passion-driven environment. Employees frequently highlight the \"travel-obsessed\" culture and the perks of working in a beautiful downtown Toronto office (2 Queen St East).\n*   **Tech Focus:** As a Frontend Developer, you will likely be part of a centralized tech team that supports multiple brands. The company emphasizes \"personalization,\" suggesting that their frontend goals focus on high-quality UI/UX to mirror the premium nature of their physical travel services.\n*   **Values:** The company culture leans heavily on expertise and \"extraordinary people.\" For an intern, this suggests a mentorship-heavy environment where domain knowledge (travel) is as valued as technical skill."
+}

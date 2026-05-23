@@ -1,0 +1,60 @@
+{
+  "job_title": "Robotics - Software Development Engineer Intern - 2026 - Toronto",
+  "company_name": "Amazon",
+  "location": "Toronto, Canada",
+  "remote_status": "onsite",
+  "required_skills": [
+    "Java",
+    "Python",
+    "C++",
+    "C#",
+    "Go",
+    "Rust",
+    "TypeScript",
+    "Data structure implementation",
+    "Algorithm development",
+    "Object-oriented design principles"
+  ],
+  "preferred_skills": [
+    "AWS",
+    "SQL",
+    "NoSQL",
+    "AI tools for development productivity",
+    "Open-source contribution",
+    "Version control systems",
+    "SDLC",
+    "Robotics",
+    "Computer Vision",
+    "Machine Learning",
+    "Optimization",
+    "Manipulation",
+    "Perception",
+    "Motion Planning and Controls",
+    "Movement",
+    "Autonomous Navigation",
+    "Path Planning"
+  ],
+  "experience_years_min": null,
+  "experience_years_max": null,
+  "seniority_level": "intern",
+  "education_requirements": "Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields",
+  "salary": null,
+  "key_responsibilities": [
+    "Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services.",
+    "Design and develop scalable solutions using cloud-native architectures and microservices in a large distributed computing environment.",
+    "Participate in code reviews and contribute to technical documentation.",
+    "Build and maintain resilient distributed systems that are scalable, fault-tolerant, and cost-effective.",
+    "Leverage and contribute to the development of GenAI and AI-powered tools to enhance development productivity.",
+    "Write clean, maintainable code following best practices and design patterns.",
+    "Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties.",
+    "Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues.",
+    "Design, develop and test software components that interact with fulfillment center technologies, such as robotics, material handling equipment, computer vision, and cloud services."
+  ],
+  "benefits": [
+    "Mentorship",
+    "Personal and professional development activities",
+    "Networking opportunities"
+  ],
+  "posting_url": "https://www.amazon.jobs/en/jobs/3136815/robotics-software-development-engineer-intern-2026-toronto",
+  "company_research": "Amazon is a global technology titan operating across e-commerce, cloud computing (AWS), digital streaming, and AI. With over 1.5 million employees, it is one of the world’s largest private employers. For an SDE applicant, the most critical takeaway is Amazon’s unique **Leadership Principles (LPs)**, which dictate everything from daily coding decisions to the interview process.\n\n**What They Do & Recent News**\nWhile primarily known for its retail marketplace, Amazon’s profit engine is **AWS**, which powers a significant portion of the internet. Recent developments focus heavily on **Generative AI**, with the company investing billions into its \"Amazon Bedrock\" platform and \"Q\" AI assistant to compete with Google and Microsoft. In early 2025, the company made headlines by enforcing a strict **five-day in-office mandate**, signaling a shift toward a more traditional, high-intensity corporate presence.\n\n**Engineering Culture**\nAmazon’s culture is defined by \"Customer Obsession\" and \"Ownership.\" Engineers are expected to be \"full-stack\" in their responsibility, often following a \"you build it, you run it\" DevOps model. \n*   **Scalability:** You will work on distributed systems handling massive traffic (millions of requests per second).\n*   **Data-Driven:** Decisions are made using metrics rather than intuition.\n*   **Writing Culture:** Instead of PowerPoints, teams use \"six-pagers\" (narrative memos) to propose ideas, requiring strong written communication skills.\n\n**Applicant Tip:** Glassdoor and internal sentiment often highlight a \"frugal\" and high-pressure environment with a focus on \"Deliver Results.\" To succeed, align your resume with LPs like *Bias for Action* and *Invent and Simplify*, as these are the primary lenses through which you will be evaluated."
+}
