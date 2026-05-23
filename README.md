@@ -1,4 +1,4 @@
-# Applai
+# Fitforge
 
 An AI-powered job application assistant. Upload job postings, get a market analysis, compare your resume against the market, and generate per-posting application reports with fit scores, cover letters, resume rewrites, and interview prep.
 
@@ -170,8 +170,8 @@ A `Dockerfile` and `railway.json` are included for one-command deployment to [Ra
 The Docker build compiles the Next.js frontend to static files and serves everything from the FastAPI backend on a single port — no separate frontend server needed in production.
 
 ```bash
-docker build -t applai .
-docker run -p 8000:8000 --env-file .env applai
+docker build -t fitforge .
+docker run -p 8000:8000 --env-file .env fitforge
 ```
 
 ---
@@ -179,7 +179,7 @@ docker run -p 8000:8000 --env-file .env applai
 ## Project Structure
 
 ```
-applai/
+fitforge/
 ├── .env.example                # Environment variable template
 ├── pyproject.toml              # Python dependencies (uv)
 ├── Dockerfile                  # Multi-stage build (Node + Python)
